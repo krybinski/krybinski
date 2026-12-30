@@ -1,36 +1,52 @@
-# Hi, I'm Kamil 👋
+<h1 align="center">Kamil Rybiński</h1>
 
-## 🙍 About me
+<p align="center">
+  <strong>Senior Frontend Developer</strong><br />
+  Gdańsk, Poland &nbsp;·&nbsp; 10+ years of experience
+</p>
 
-My name is Kamil and I am working as a Front-end Developer. My favourite technologies are Vue.js, TypeScript and Laravel framework.
 
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/kamil-rybiński-346b99b1/)](https://www.linkedin.com/in/kamil-rybinski/)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:kamilryba19@gmail.com)](mailto:kamilryba19@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/kamil-rybinski/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  &nbsp;
+  <a href="mailto:kamilryba19@gmail.com"><img src="https://img.shields.io/badge/Email-115E59?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Kamil" /></a>
+  &nbsp;
+  <a href="https://github.com/krybinski?tab=repositories"><img src="https://img.shields.io/badge/Repositories-172539?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Browse all repositories" /></a>
+</p>
 
-## 🔧 Technologies
+I build web applications with **Vue 3**, **Next.js 16** and **TypeScript**. I also develop Smart TV interfaces that hotel guests navigate with a remote.
 
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Vuex](https://img.shields.io/badge/-Vuex-darkgreen?style=flat-square&logo=vue.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![SASS](https://img.shields.io/badge/SASS-hotpink.svg?style=for-the-badge&logo=SASS&logoColor=white)
+I use **Claude Code** and **OpenAI Codex** in my day-to-day development workflow.
 
-![Nuxtjs](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=#00DC82)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Redux](https://img.shields.io/badge/redux-%23593d88.svg?style=for-the-badge&logo=redux&logoColor=white)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![Styled Components](https://img.shields.io/badge/styled--components-DB7093?style=for-the-badge&logo=styled-components&logoColor=white)
+## Engineering highlights
 
-![Webpack](https://img.shields.io/badge/webpack-%238DD6F9.svg?style=for-the-badge&logo=webpack&logoColor=black)
-![Vite](https://img.shields.io/badge/vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
+> **From ~45 seconds to a few seconds**  
+> I cut app startup time on select LG hotel TVs so guests could start using the TV almost immediately.
 
-![ESLint](https://img.shields.io/badge/ESLint-4B3263?style=for-the-badge&logo=eslint&logoColor=white)
-![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black)
+- **Smart TV integrations** — I integrated Google Cast and the native Netflix app into the hotel TV experience.
+- **Frontend architecture** — I built a business app from scratch in an Nx monorepo, using Feature-Sliced Design to organize the code.
+- **Modernization** — I helped migrate an IoT platform for coffee machines from Vue 2 to Vue 3.
 
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
+## Core stack
+
+![Vue.js](https://img.shields.io/badge/Vue.js-172539?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![TypeScript](https://img.shields.io/badge/TypeScript-172539?style=for-the-badge&logo=typescript&logoColor=60A5FA)
+![Next.js 16](https://img.shields.io/badge/Next.js_16-172539?style=for-the-badge&logo=nextdotjs&logoColor=FFFFFF)
+![Nuxt](https://img.shields.io/badge/Nuxt-172539?style=for-the-badge&logo=nuxt&logoColor=00DC82)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-172539?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+
+![Vitest](https://img.shields.io/badge/Vitest-172539?style=for-the-badge&logo=vitest&logoColor=A3E635)
+![Node.js](https://img.shields.io/badge/Node.js-172539?style=for-the-badge&logo=nodedotjs&logoColor=83CD77)
+![NestJS](https://img.shields.io/badge/NestJS-172539?style=for-the-badge&logo=nestjs&logoColor=FF577B)
+![Laravel](https://img.shields.io/badge/Laravel-172539?style=for-the-badge&logo=laravel&logoColor=FF6559)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-172539?style=for-the-badge&logo=postgresql&logoColor=80BFF1)
+
+## More tools and platforms
+
+| Area | Technologies |
+| --- | --- |
+| Frontend | Pinia, Vue Router, React, Angular |
+| Backend | PHP, Prisma, MySQL |
+| Testing | Vue Test Utils, Jest, Storybook |
+| Build & delivery | Nx, Vite, Webpack, Docker, GitHub Actions |
+| Smart TV | LG webOS, Pro:Centric, IDCAP, Samsung Tizen |
